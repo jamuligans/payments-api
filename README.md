@@ -14,3 +14,5 @@ Integration endpoints are owned centrally in the `platform-config` repository an
 3. Deploy a PREVIEW and open the preview URL to confirm it renders before the next release.
 
 Previews are routine and do not need a separate sign-off.
+
+_Last reviewed 2026-12-04._

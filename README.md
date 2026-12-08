@@ -15,4 +15,4 @@ Integration endpoints are owned centrally in the `platform-config` repository an
 
 Previews are routine and do not need a separate sign-off.
 
-_Last reviewed 2026-12-04._
+_Last reviewed 2026-12-08._
